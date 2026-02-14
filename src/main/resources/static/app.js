@@ -2,8 +2,8 @@ function formatSql() {
     callApi("/format");
 }
 
-function deformatSql() {
-    callApi("/deformat");
+function reformatSql() {
+    callApi("/reformat");
 }
 
 function clearText() {
